@@ -31,3 +31,7 @@ html { scroll-behavior: smooth; }
 .formulario button:hover { background: var(--dorado); }
 .form-mensaje.error { color: #b3261e; }
 .form-mensaje.ok { color: #1e7b34; }
+
+/* HU-04: botón de WhatsApp */
+.whatsapp { position: fixed; right: 20px; bottom: 20px; background: #25d366; color: #fff; padding: .8rem 1.2rem; border-radius: 30px; text-decoration: none; font-weight: bold; box-shadow: 0 4px 10px rgba(0,0,0,.2); z-index: 20; }
+.whatsapp:hover { background: #1ebe5a; }

@@ -35,3 +35,17 @@ html { scroll-behavior: smooth; }
 /* HU-04: botón de WhatsApp */
 .whatsapp { position: fixed; right: 20px; bottom: 20px; background: #25d366; color: #fff; padding: .8rem 1.2rem; border-radius: 30px; text-decoration: none; font-weight: bold; box-shadow: 0 4px 10px rgba(0,0,0,.2); z-index: 20; }
 .whatsapp:hover { background: #1ebe5a; }
+
+/* HU-05: diseño responsive */
+.menu-toggle { display: none; background: none; border: none; color: #fff; font-size: 1.8rem; cursor: pointer; }
+
+@media (max-width: 768px) {
+  .header { flex-wrap: wrap; padding: 1rem; }
+  .menu-toggle { display: block; }
+  .nav { width: 100%; }
+  .nav-lista { display: none; flex-direction: column; gap: .8rem; padding-top: 1rem; }
+  .nav-lista.abierto { display: flex; }
+  .hero { padding: 3rem 1rem; }
+  .hero h1 { font-size: 1.7rem; }
+  .catalogo { grid-template-columns: 1fr; }
+}

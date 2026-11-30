@@ -16,3 +16,10 @@ html { scroll-behavior: smooth; }
 .nav-lista { list-style: none; display: flex; gap: 1.5rem; }
 .nav-lista a { color: #fff; text-decoration: none; font-weight: bold; }
 .nav-lista a:hover { color: var(--dorado); }
+
+/* HU-02: catálogo de productos */
+.catalogo { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+.producto { background: #fff; border-radius: 10px; padding: 1.2rem; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.producto-img { height: 140px; border-radius: 8px; background: var(--cafe); color: var(--dorado); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: bold; margin-bottom: 1rem; }
+.producto h3 { color: var(--cafe); }
+.precio { font-weight: bold; color: var(--dorado); margin-top: .5rem; }

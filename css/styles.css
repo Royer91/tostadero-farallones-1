@@ -23,3 +23,11 @@ html { scroll-behavior: smooth; }
 .producto-img { height: 140px; border-radius: 8px; background: var(--cafe); color: var(--dorado); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: bold; margin-bottom: 1rem; }
 .producto h3 { color: var(--cafe); }
 .precio { font-weight: bold; color: var(--dorado); margin-top: .5rem; }
+
+/* HU-03: formulario de contacto */
+.formulario { display: flex; flex-direction: column; gap: .5rem; max-width: 500px; }
+.formulario input, .formulario textarea { padding: .7rem; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; font-family: inherit; }
+.formulario button { margin-top: .8rem; padding: .8rem; background: var(--cafe); color: #fff; border: none; border-radius: 6px; font-size: 1rem; cursor: pointer; }
+.formulario button:hover { background: var(--dorado); }
+.form-mensaje.error { color: #b3261e; }
+.form-mensaje.ok { color: #1e7b34; }

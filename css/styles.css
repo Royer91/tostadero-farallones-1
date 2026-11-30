@@ -1,0 +1,11 @@
+:root { --cafe: #4b2e1e; --crema: #f5ede3; --dorado: #c8963e; --texto: #2b2118; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, Helvetica, sans-serif; color: var(--texto); background: var(--crema); line-height: 1.6; }
+.header { background: var(--cafe); color: #fff; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.4rem; font-weight: bold; }
+.logo span { color: var(--dorado); }
+.hero { text-align: center; padding: 5rem 1rem; background: #6b4430; color: #fff; }
+.hero h1 { font-size: 2.4rem; margin-bottom: .5rem; }
+.seccion { max-width: 1000px; margin: 0 auto; padding: 3rem 1.5rem; }
+.seccion h2 { color: var(--cafe); margin-bottom: 1rem; }
+.footer { background: var(--cafe); color: #fff; text-align: center; padding: 1.2rem; }

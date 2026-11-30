@@ -23,3 +23,12 @@ form.addEventListener('submit', function (e) {
     form.reset();
   }
 });
+
+// HU-05: menú desplegable en celulares
+const menuToggle = document.getElementById('menuToggle');
+const navLista = document.getElementById('navLista');
+
+menuToggle.addEventListener('click', () => navLista.classList.toggle('abierto'));
+navLista.querySelectorAll('a').forEach(enlace =>
+  enlace.addEventListener('click', () => navLista.classList.remove('abierto'))
+);

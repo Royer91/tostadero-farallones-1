@@ -54,7 +54,19 @@
       <p>Somos un tostadero familiar que trabaja con caficultores de la zona rural de Cali, en las montañas de los Farallones. Seleccionamos y tostamos cada lote en pequeñas cantidades para conservar su aroma y su sabor.</p>
     </section>
 
-    <!-- HU-03: formulario de contacto -->
+    <section id="contacto" class="seccion">
+      <h2>Contáctanos</h2>
+      <form id="formContacto" class="formulario" novalidate>
+        <label for="nombre">Nombre *</label>
+        <input type="text" id="nombre" name="nombre">
+        <label for="correo">Correo electrónico *</label>
+        <input type="email" id="correo" name="correo">
+        <label for="mensaje">Mensaje *</label>
+        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+        <button type="submit">Enviar</button>
+        <p id="formMensaje" class="form-mensaje"></p>
+      </form>
+    </section>
   </main>
 
   <footer class="footer">
@@ -62,6 +74,6 @@
   </footer>
 
   <!-- HU-04: botón de WhatsApp -->
-  <!-- Scripts -->
+  <script src="js/main.js"></script>
 </body>
 </html>
